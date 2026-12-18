@@ -1,0 +1,74 @@
+# Qudit Stabilizer Learning Cost
+
+This repository determines the worst-case number of iid unknown pure-state
+copies needed to recover the exact unsigned Weyl stabilizer subgroup for an
+arbitrary local qudit dimension. The scientific account is split by topic.
+
+Canonical entrypoints:
+- README.md: question, principal theorem, restricted width classification,
+  specialist and learning routes, reproduction command, scope and contact.
+- science/README.md: connected scientific reading route and interpretation.
+- science/model.md: authoritative definitions, assumptions, resource model
+  and exact claims.
+- science/measurement.md: ordinary tensor-product Weyl representation,
+  modular shear circuit, Fourier outcomes and characteristic function.
+- science/copy_upper.md: baseline subtraction, anti-concentration, primary
+  quotient ranks, confidence bound, annihilator recovery and resource accounting.
+- science/copy_lower.md: pure-state hard families, information bound, product
+  discrimination across prime factors, confidence lower bound and minimax law.
+- science/width.md: exact arithmetic minima in the primitive scalar-coefficient
+  measurement class and the limit of that classification.
+- references/RELATED_WORK.md: source-specific attribution and precise comparison
+  with Hinsche et al., Allcock et al., and Liu et al.
+- references/references.bib: structured bibliographic metadata and versions.
+- verification/README.md: commands, dependencies, checked ingredients and scope.
+- verification/check_science.py: deterministic numerical and finite algebraic
+  diagnostics.
+
+Learning entrypoints:
+- learning/README.md: common self-directed learning route.
+- learning/ANCHOR.md: the single educational anchor (John Watrous, The Theory
+  of Quantum Information, 2018), relevant sections, notation and source-to-proof
+  bridge.
+- learning/MILESTONES.md: exactly 30 project-intrinsic milestones.
+- learning/WORKED_EXAMPLE.md: explicit eight-level, one-qudit example, including
+  the five-copy shear and construction of the annihilator from possible
+  measured outcomes.
+
+Reader routes:
+- To understand the question and result: read science/model.md and
+  science/README.md; follow the measurement, upper bound and lower bound.
+- To inspect the theorem: check the exact promise, dimension and confidence
+  range in science/model.md; then read its corresponding proof and attribution.
+- To check the resource accounting: distinguish total supplied copies, coherent
+  input width, native modular gate counts and separate classical preprocessing
+  in the model and upper bound.
+- To learn the project: use the anchor bridge and milestones, then follow
+  the worked example and proof files.
+- To reproduce finite ingredients: follow verification/README.md and run the
+  actual command. Finite checks do not prove asymptotic or universal results.
+
+Essential distinctions:
+- The input is iid copies of a pure state, not access to a preparation oracle.
+  The output is an exact unsigned subgroup, not eigenvalue phases or a full
+  state description.
+- With ell denoting the number of distinct prime factors of d, the minimax
+  copy complexity is Theta((n + ln(ell/delta))/epsilon), uniformly in d >= 2,
+  n >= 1, 0 < epsilon <= 1/16 and 0 < delta <= 1/4, under the strict amplitude
+  gap outside the subgroup.
+- The lower bound allows arbitrary collective measurements. At most five
+  copies must be coherent at once for the upper bound; minimum lengths
+  2/3/4/5 apply only in the primitive scalar-coefficient class.
+- Known constant-width sampling ideas are prior work (especially Allcock et
+  al.). The dimension-uniform copy bound, converse with physical stabilizer
+  families and restricted width analysis are the specific results here.
+- The label-outcome annihilator uses the ordinary dot pairing, distinct from
+  the alternating form determining commutation of Weyl operators.
+- Baseline differences, not raw outcomes, remove the unknown character phase.
+  Quotient ranks underlie the proof; the algorithm does not require their values.
+- Native modular arithmetic and single-qudit Fourier measurements are counted
+  separately from parameter preprocessing and classical subgroup arithmetic.
+  No claim about hardware wall-clock time or unrestricted coherent-width
+  optimality follows.
+- Prior research sources supply necessary attribution and proof ingredients,
+  while the single textbook supplies the educational foundation.
