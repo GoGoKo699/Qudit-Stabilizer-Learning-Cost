@@ -49,13 +49,14 @@ For powers of two:
 
 - Modulo two the pair $`(1,1)`$ works.
 - Modulo four the tuple $`(1,1,1,1)`$ works.
-- Modulo eight use $`(1,1,1,1,2)`$. Suppose the tuple has already been lifted modulo $`2^t`$ for $`t\geq3`$. Keep the first entry one and select another odd coefficient $`b`$. If necessary add $`2^{t-1}`$ to it. The change in its square is
 
-  ```math
-  (b+2^{t-1})^2-b^2=2^t b+2^{2t-2}=2^t\pmod{2^{t+1}}.
-  ```
+Modulo eight use $`(1,1,1,1,2)`$. Suppose the tuple has already been lifted modulo $`2^t`$ for $`t\geq3`$. Keep the first entry one and select another odd coefficient $`b`$. If necessary add $`2^{t-1}`$ to it. The change in its square is
 
-  Thus exactly the next bit of the square sum is toggled, preserving earlier congruences and oddness. Repeat to lift to every higher power of two.
+```math
+(b+2^{t-1})^2-b^2=2^t b+2^{2t-2}=2^t\pmod{2^{t+1}}.
+```
+
+Thus exactly the next bit of the square sum is toggled, preserving earlier congruences and oddness. Repeat to lift to every higher power of two.
 
 Pad the local tuples with zeros to the maximum needed length, always keeping first entry one. Combine each coordinate by CRT. These constructions attain all table entries.
 
