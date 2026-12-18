@@ -45,7 +45,7 @@ with the ordinary finite-field dot-product annihilator. For a pure phase operato
 A shift outside $`p^{e-1}V`$ produces zero overlap because the support and its translate are disjoint. For a nonzero shift within this subspace, at most two terms pair zero's amplitude with a small amplitude; all remaining $`N-2`$ terms pair two small amplitudes. For every $`\theta`$ and phase exponent the triangle inequality yields
 
 ```math
-2\sqrt{\frac{\alpha(1-\alpha)}{N-1}}
+2\frac{\sqrt{\alpha(1-\alpha)}}{\sqrt{N-1}}
 +\frac{(N-2)\alpha}{N-1}\leq2\sqrt{\alpha}+\alpha\lt1-\alpha.
 ```
 
@@ -116,7 +116,7 @@ For each factor $`q_i=p_i^{e_i}`$, prepare one of two first-site states, with ev
 ```math
 |u_{i,0}\rangle=|0\rangle,\qquad
 |u_{i,1}\rangle=\sqrt{1-\alpha}|0\rangle+
-\sqrt{\frac{\alpha}{p_i-1}}\sum_{j=1}^{p_i-1}|p_i^{e_i-1}j\rangle.
+\frac{\sqrt{\alpha}}{\sqrt{p_i-1}}\sum_{j=1}^{p_i-1}|p_i^{e_i-1}j\rangle.
 ```
 
 Choose independent uniform bits $`b_i`$ and use the product over all factors, inverting the CRT basis relabelling to obtain a physical qudit state. In factor $`i`$, the subgroup at the first site for the zero state consists of all phase labels, whereas the subgroup for $`|u_{i,1}\rangle`$ consists only of phase labels with exponent divisible by $`p_i`$. This follows from the preceding subgroup and gap calculation for the full one-dimensional subspace of $`\mathbb F_{p_i}`$ with phase zero. All other sites contribute fixed known subgroups. The exact global subgroup therefore determines the complete bit string, and all such states obey the strict gap.
