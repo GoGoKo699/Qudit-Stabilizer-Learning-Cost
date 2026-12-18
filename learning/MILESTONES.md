@@ -237,13 +237,7 @@ The single [educational anchor](ANCHOR.md) is Watrous, *The Theory of Quantum In
 - **Central question:** Why does combining the three necessary resources close the asymptotic copy-complexity question?
 - **Understanding target:** Explain why a maximum of the three lower bounds is within a universal factor of their sum, compare it with the constructive bound, and retain the precise gap and confidence regime.
 - **Dependencies and story role:** M14, M22, M26–M28; integrates the complete resource theorem.
-- **Conceptual connection:** In the stated regime the optimal copy count scales as
-
-  ```math
-  \Theta\left(\frac{n+\ln(\ell/\delta)}{\varepsilon}\right).
-  ```
-
-  Here $`\ell`$ is the number of distinct prime factors and $`\delta`$ is the maximum failure probability. The lower bound allows arbitrary joint measurements, not just the constructive measurement.
+- **Conceptual connection:** In the stated regime the optimal copy count scales as $`\Theta\left(\frac{n+\ln(\ell/\delta)}{\varepsilon}\right)`$. Here $`\ell`$ is the number of distinct prime factors and $`\delta`$ is the maximum failure probability. The lower bound allows arbitrary joint measurements, not just the constructive measurement.
 - **Source pointers:** [Model](../science/model.md), [Upper bound](../science/copy_upper.md), [Lower bound](../science/copy_lower.md).
 
 ### M30 — What the theorem does, and does not, establish

@@ -72,18 +72,18 @@ The copy-complexity statement treats $`d`$ as a known model parameter, so $`\ell
 
 ## Relationship to prior work
 
-- [Allcock, Doriguello, Ivanyos and Santha, arXiv:2510.06848v3](https://arxiv.org/abs/2510.06848v3), theorem 53, give an eight-copy-block algorithm with bound
+[Allcock, Doriguello, Ivanyos and Santha, arXiv:2510.06848v3](https://arxiv.org/abs/2510.06848v3), theorem 53, give an eight-copy-block algorithm with bound
 
-  ```math
-  O\!\left(\frac{1}{\varepsilon}
-  \min\left\{n\sum_i e_i+\ln\frac1\delta,\
-  n\ln p_{\max}+\ln\frac{\ell}{\delta}\right\}\right).
-  ```
+```math
+O\!\left(\frac{1}{\varepsilon}
+\min\left\{n\sum_i e_i+\ln\frac1\delta,\
+n\ln p_{\max}+\ln\frac{\ell}{\delta}\right\}\right).
+```
 
-  Their conjugation operation also implies smaller single-output marginal blocks; reducing eight input copies to five alone is therefore not claimed as new. The theorem above sharpens dimension-dependent factors by using vector-space generation in each prime-primary quotient, and establishes a matching worst-case lower bound.
+Their conjugation operation also implies smaller single-output marginal blocks; reducing eight input copies to five alone is therefore not claimed as new. The theorem above sharpens dimension-dependent factors by using vector-space generation in each prime-primary quotient, and establishes a matching worst-case lower bound.
 
-- [Hinsche, Eisert and Carrasco, PRX Quantum 7, 020337 (2026)](https://doi.org/10.1103/6frk-891j), [arXiv:2505.15770v3](https://arxiv.org/abs/2505.15770v3), theorem 6, use a Fourier-sampling representation on multiple qudit copies. Their stated bound is $`O(n\log d\max\{d,1/\varepsilon\})`$ copies. The present circuit is a phase-safe tensor-character Fourier sampler with a dimension-independent ceiling on its coherent block size.
+[Hinsche, Eisert and Carrasco, PRX Quantum 7, 020337 (2026)](https://doi.org/10.1103/6frk-891j), [arXiv:2505.15770v3](https://arxiv.org/abs/2505.15770v3), theorem 6, use a Fourier-sampling representation on multiple qudit copies. Their stated bound is $`O(n\log d\max\{d,1/\varepsilon\})`$ copies. The present circuit is a phase-safe tensor-character Fourier sampler with a dimension-independent ceiling on its coherent block size.
 
-- [Liu, Carrasco, Eisert and Bellante, arXiv:2609.35656](https://arxiv.org/abs/2609.35656), sections 3 and 5, establish optimal sample and preparation-query bounds for general abelian StateHSP. Their worst-case general copy bound depends on the logarithm of the quotient order. That is not an application-specific stabilizer lower bound: section 7 explicitly leaves matching bounds for the applications, including hidden stabilizer groups, as a separate question. Here the explicit Weyl-symmetry model, including composite dimensions, gives a sharper copy dependence and physically realizable hard families. The lower bound adapts their phase-averaged information method rather than claiming that proof technique itself is new. Their stronger preparation-query model is outside our scope.
+[Liu, Carrasco, Eisert and Bellante, arXiv:2609.35656](https://arxiv.org/abs/2609.35656), sections 3 and 5, establish optimal sample and preparation-query bounds for general abelian StateHSP. Their worst-case general copy bound depends on the logarithm of the quotient order. That is not an application-specific stabilizer lower bound: section 7 explicitly leaves matching bounds for the applications, including hidden stabilizer groups, as a separate question. Here the explicit Weyl-symmetry model, including composite dimensions, gives a sharper copy dependence and physically realizable hard families. The lower bound adapts their phase-averaged information method rather than claiming that proof technique itself is new. Their stronger preparation-query model is outside our scope.
 
 See [Related work](../references/RELATED_WORK.md) for the bibliography and detailed comparisons.
