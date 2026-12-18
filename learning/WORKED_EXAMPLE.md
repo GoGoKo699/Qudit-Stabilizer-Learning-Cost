@@ -7,7 +7,7 @@ This example illustrates a promised pure state that does not need to be a stabil
 Take
 
 ```math
-|\psi\rangle=\sqrt{\frac 78}|0\rangle+\sqrt{\frac 18}|4\rangle.
+|\psi\rangle=\frac{\sqrt{7}}{\sqrt{8}}|0\rangle+\frac{1}{\sqrt{8}}|4\rangle.
 ```
 
 Let $`W_{v,w}=P_{(v,w)}=X^vZ^w`$, where $`P_{(v,w)}`$ is the notation used in the [model](../science/model.md). If $`v=0`$, the expectation is
