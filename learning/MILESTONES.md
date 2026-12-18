@@ -189,8 +189,8 @@ The single [educational anchor](ANCHOR.md) is Watrous, *The Theory of Quantum In
 - **Central question:** Which arithmetic features determine whether two, three, four or five copy coefficients are necessary in this construction?
 - **Understanding target:** Explain the odd-prime square criterion, the parity obstruction modulo four and eight, lifting to prime powers, and combining local solutions by the Chinese remainder theorem.
 - **Dependencies and story role:** M06, M15; makes the separate coherent-width statement precise.
-- **Conceptual connection:** Divisibility properties of the qudit dimension affect the shortest primitive phase-cancelling vector, without changing the order of the total-copy complexity.
-- **Source pointers:** [Width](../science/width.md), [Worked example](WORKED_EXAMPLE.md).
+- **Conceptual connection:** Divisibility properties of the qudit dimension affect the shortest primitive phase-cancelling vector, without changing the order of the total-copy complexity. The one- and two-qudit fresh four-copy witnesses at dimension eight demonstrate why the moment-class minimum cannot be transferred to every POVM; their single-label task has a different promise and output.
+- **Source pointers:** [Width](../science/width.md), [Worked example](WORKED_EXAMPLE.md), [Companion comparison](../science/primitive_extraction.md).
 
 ### M24 — A hidden-subspace family of promised states
 
@@ -243,7 +243,7 @@ The single [educational anchor](ANCHOR.md) is Watrous, *The Theory of Quantum In
 ### M30 — What the theorem does, and does not, establish
 
 - **Central question:** How should the result be used and compared with other quantum learning results?
-- **Understanding target:** Distinguish the optimal total-copy theorem from peak coherent input-copy width and its restricted arithmetic classification; explain exact unsigned subgroup learning under a pure-state gap versus tomography, noisy-input recovery, eigenvalue-phase reconstruction, and gate-level accounting.
+- **Understanding target:** Distinguish the optimal total-copy theorem from peak coherent input-copy width and its restricted arithmetic classification; explain exact unsigned subgroup learning under a pure-state gap versus tomography, noisy-input recovery, eigenvalue-phase reconstruction, and gate-level accounting. State the unique fresh-packet promise, primitive output, and no-error condition of the companion result, and contrast its five-copy lower and upper bounds with this learning architecture.
 - **Dependencies and story role:** M14–M29; final synthesis, joining the measurement, arithmetic recovery and information limits into one bounded contribution.
-- **Conceptual connection:** The construction reduces the unknown-state copy task to finite-group generation without requiring a coherent measurement over all copies. The converse proves optimal copy scaling but not a globally minimum coherent width. Known dimension data and arithmetic preprocessing remain separate from state-copy costs.
-- **Source pointers:** [Model](../science/model.md), [Measurement](../science/measurement.md), [Upper bound](../science/copy_upper.md), [Lower bound](../science/copy_lower.md), [Width](../science/width.md), [Worked example](WORKED_EXAMPLE.md).
+- **Conceptual connection:** The construction reduces the unknown-state copy task to finite-group generation without requiring a coherent measurement over all copies. The converse proves optimal copy scaling but not a globally minimum coherent width. The companion's arbitrary-POVM obstruction uses exact wrong-label tensor spans without any earlier data; a subgroup learner can use a baseline and need not emit individual certified labels. Known dimension data and arithmetic preprocessing remain separate from state-copy costs.
+- **Source pointers:** TQI §2.3.1, §4.1.2, §7.1.1; [Model](../science/model.md), [Measurement](../science/measurement.md), [Upper bound](../science/copy_upper.md), [Lower bound](../science/copy_lower.md), [Width](../science/width.md), [Worked example](WORKED_EXAMPLE.md), [Companion comparison](../science/primitive_extraction.md).

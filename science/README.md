@@ -9,6 +9,7 @@ The goal is to learn a pure state's exact unsigned stabilizer subgroup without r
 3. [Copy upper bound](copy_upper.md) translates the distribution by a measured baseline and gives a bound on its mass in every proper subgroup. Generation is tested mathematically by the ranks of prime-primary quotients. The recovery algorithm itself outputs the annihilator of the generated module; it need not know the unknown ranks.
 4. [Copy lower bound](copy_lower.md) uses actual pure states in the given local dimension, not general hidden-subgroup oracles. A subspace-indexed family forces a cost proportional to the number of sites divided by the gap, a product family across prime factors forces a logarithmic cost in their number, and binary discrimination supplies the confidence dependence. These arguments allow arbitrary collective measurements.
 5. [Restricted coherent width](width.md) determines the least length of a primitive scalar-coefficient vector that cancels the Weyl multiplication phase. This is a classification of a construction, not an unrestricted lower bound on measurement width.
+6. [Fresh primitive extraction and learning width](primitive_extraction.md) relates the companion fresh-packet problem to this classification: small-system four-copy witnesses, an arbitrary-POVM no-go at dimension eight for at least five sites, and a direct fresh five-copy sampler. The full subgroup-learning theorem and its scope remain unchanged.
 
 ## How the mechanisms meet
 

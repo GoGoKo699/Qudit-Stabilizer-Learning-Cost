@@ -32,6 +32,8 @@ It uses at most eight simultaneous input copies in Algorithm 2. Its prime-dimens
 
 The present [measurement account](../science/measurement.md) supplies a direct scalar shear, and the [upper bound](../science/copy_upper.md) uses rank growth in the primary quotients rather than counting subgroup-chain steps or all hyperplanes. This removes both the sum of prime exponents and the logarithm of the largest prime from the dimension-uniform copy bound. The [lower-bound account](../science/copy_lower.md) shows that the remaining dependence on the number of sites, gap, distinct prime factors and confidence is necessary under the physical copy model. The restricted [width classification](../science/width.md) specifies exactly what construction class its arithmetic minima apply to.
 
+Result 4 and Corollary 54 of the same work give linear-in-site-count copy complexity at fixed confidence for learning exact stabilizer states at arbitrary local dimension, with at most eight input copies coherent per measurement. In particular this is a relevant comparator for the smaller free pure-stabilizer family, but ordinary learning from repeated observations is not the companion's fresh-packet unambiguous primitive-output problem.
+
 <a id="liu2026"></a>
 ## Liu et al. (2026)
 
@@ -48,8 +50,12 @@ John Watrous, *The Theory of Quantum Information*, Cambridge University Press, 2
 
 The cited textbook is the single [educational anchor](../learning/ANCHOR.md). Its discrete Weyl calculus (Section 4.1.2), discrimination theorem (Section 3.1, Theorem 3.4), and Holevo information bound (Section 5.3.3, Theorem 5.49) give foundations used in the project. The bridge identifies the additional algebra and reasoning supplied here.
 
+## Companion fresh primitive-label problem
+
+[Stabilizer Generator Copy Threshold](https://github.com/GoGoKo699/Stabilizer-Generator-Copy-Threshold) treats the distinct one-packet extraction task. The [companion comparison](../science/primitive_extraction.md) identifies the new arbitrary-measurement four-copy no-go at dimension eight and at least five sites, positive small-system witnesses, and a separate phase-safe five-copy primitive sampler under the free stabilizer promise. The companion owns the analytic proof and exact certificates. Its no-error single-label problem is not equivalent to learning the full subgroup with a gap and error tolerance.
+
 ## Scope of the comparison
 
-The headline result concerns the worst case over arbitrary pure states with the stated gap. It does not imply optimal learning for the smaller class of exact stabilizer states, nor a lower bound on finding a single nonzero stabilizer label. It does not concern signed stabilizer recovery, state-preparation access or unrestricted coherent-width optimality. The four references above are selected for their direct technical relevance; the stated mathematical results and their proof scope, rather than an unqualified priority claim, define the contribution.
+The headline result concerns the worst case over arbitrary pure states with the stated gap. It does not imply optimal learning for the smaller class of exact stabilizer states, nor a lower bound on finding a single nonzero stabilizer label. It does not concern signed stabilizer recovery, state-preparation access or unrestricted coherent-width optimality. The external references above are selected for their direct technical relevance; the stated mathematical results and their proof scope, rather than an unqualified priority claim, define the contribution.
 
 A structured [bibliography](references.bib) records the corresponding source metadata and versions.
