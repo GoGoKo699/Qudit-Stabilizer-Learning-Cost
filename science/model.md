@@ -66,6 +66,8 @@ with constants independent of every parameter. The upper bound uses at most five
 
 The [measurement construction](measurement.md) and [upper-bound proof](copy_upper.md) give the algorithm. The [lower-bound proof](copy_lower.md) supplies promised physical qudit states for every factorization of the local dimension. The [block-width proof](width.md) gives an exact arithmetic classification within a specified tensor-character measurement class, not a lower bound on arbitrary learning protocols.
 
+A [companion task](primitive_extraction.md) requires one primitive label without error from one fresh packet, under a free pure-stabilizer promise rather than the general gap promise. Its arbitrary-POVM lower bound at dimension eight and at least five sites is not a coherent-width lower bound for this full-subgroup learning model, which can use previous classical outcomes and a nonzero final error tolerance.
+
 ## Access and accounting
 
 The copy-complexity statement treats $`d`$ as a known model parameter, so $`\ell(d)`$ and a short modular coefficient vector can be prepared beforehand. This preprocessing is independent of the unknown input and consumes zero input copies. [Measurement](measurement.md) and [Block width](width.md) describe the coefficient construction. The [Upper bound](copy_upper.md) charges all input copies, including the baseline, and explains modular postprocessing. If the dimension is supplied without factorization and one does not determine its factor count, replacing $`\ell`$ by $`\lfloor\log_2 d\rfloor`$ provides a valid but potentially weaker budget. Copy optimality does not imply an optimal bit-complexity or a physical noise threshold.

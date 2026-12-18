@@ -18,12 +18,17 @@ Canonical entrypoints:
   discrimination across prime factors, confidence lower bound and minimax law.
 - science/width.md: exact arithmetic minima in the primitive scalar-coefficient
   measurement class and the limit of that classification.
+- science/primitive_extraction.md: companion fresh-packet primitive output,
+  one- and two-site four-copy witnesses, arbitrary-POVM no-go at dimension eight
+  and at least five sites, direct five-copy sampler, and the scope distinction.
 - references/RELATED_WORK.md: source-specific attribution and precise comparison
   with Hinsche et al., Allcock et al., and Liu et al.
 - references/references.bib: structured bibliographic metadata and versions.
 - verification/README.md: commands, dependencies, checked ingredients and scope.
 - verification/check_science.py: deterministic numerical and finite algebraic
   diagnostics.
+- verification/check_fresh_sampler.py: finite integer coefficient lifts and
+  moment/uniformity checks on free stabilizers for the direct fresh sampler.
 
 Learning entrypoints:
 - learning/README.md: common self-directed learning route.
@@ -59,6 +64,10 @@ Essential distinctions:
 - The lower bound allows arbitrary collective measurements. At most five
   copies must be coherent at once for the upper bound; minimum lengths
   2/3/4/5 apply only in the primitive scalar-coefficient class.
+- The companion's fresh-packet task requires an unambiguous primitive label
+  on a free pure stabilizer input; at dimension eight and at least five sites
+  it needs exactly five copies. This is not a lower bound on adaptive or
+  unrestricted full-subgroup learning width.
 - Known constant-width sampling ideas are prior work (especially Allcock et
   al.). The dimension-uniform copy bound, converse with physical stabilizer
   families and restricted width analysis are the specific results here.

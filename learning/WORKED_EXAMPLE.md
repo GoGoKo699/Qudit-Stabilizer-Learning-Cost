@@ -29,7 +29,7 @@ L=\{(0,0),(0,2),(0,4),(0,6)\},\qquad
 H=L^{\mathrm{ann}}=\mathbb Z_8\times\{0,4\}.
 ```
 
-The largest modulus outside $`L`$ is $`3/4`$. This state therefore satisfies the strict gap promise at, for example, $`\varepsilon=1/16`$. It has only four unsigned stabilizer labels, not eight.
+The largest modulus outside $`L`$ is $`3/4`$. This state therefore satisfies the strict gap promise at, for example, $`\varepsilon=1/16`$. It has only four unsigned stabilizer labels, not eight. In fact every label in this subgroup has both coordinates even, so it contains no primitive label. This promised learning input lies outside the free maximal isotropic stabilizer promise in the [companion fresh-extraction problem](../science/primitive_extraction.md). The two five-copy statements consequently concern distinct tasks.
 
 ## 2. A commuting five-copy measurement
 

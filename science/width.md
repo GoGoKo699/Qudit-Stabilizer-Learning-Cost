@@ -68,6 +68,8 @@ CRT reduces to a prime-power local ring. A primitive vector $`u`$ extends to a s
 
 Neither classification excludes other kinds of measurements, adaptive settings or statistics lacking this moment guarantee. The theorem is an arithmetic characterization of a sampler architecture, not an unrestricted learning-width lower bound.
 
+The [companion fresh-packet comparison](primitive_extraction.md) makes this limitation concrete: at dimension eight and one or two sites, general four-copy POVMs can report a primitive stabilizer label unambiguously with positive probability. At dimension eight and at least five sites an arbitrary-POVM obstruction instead holds for that fresh primitive-output task, and a direct five-copy sampler is sufficient. This separate threshold does not impose the fresh-packet and zero-error restrictions on the learning model here.
+
 ## Preprocessing
 
 Knowing the prime-power factorization, one can construct a shortest tuple through finite-field square roots, the lifts above and CRT. Even without factoring, a universal five-entry tuple follows from a four-square decomposition of $`d-1`$. A four-square decomposition may be found by classical search; no bit-complexity optimum for that preprocessing is asserted. This computation is independent of the input state; the sample budget uses the distinct prime-factor count, supplied or precomputed as in the [model](model.md).

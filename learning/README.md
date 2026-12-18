@@ -10,4 +10,6 @@ Start with the following sequence:
 
 For a direct mathematical route, see [the model](../science/model.md), [the measurement](../science/measurement.md), [the upper bound](../science/copy_upper.md), [the lower bound](../science/copy_lower.md), and [the restricted measurement-width result](../science/width.md).
 
+Read the [companion-model comparison](../science/primitive_extraction.md) after milestones M23 and M30. It contrasts full subgroup learning with unambiguous one-packet primitive-label extraction, and follows the direct five-copy construction back to the Weyl multiplication law.
+
 The central distinction is between the number of state copies consumed and the number that must participate in one coherent measurement. The lower bound concerns the first resource even without a restriction on the second. The arithmetic width classification concerns a specified class of measurements, not all possible quantum measurements.

@@ -30,6 +30,12 @@ The implicit constants are absolute. The lower bound allows arbitrary joint meas
 
 This arithmetic classification applies to primitive scalar-coefficient measurements, not all possible joint quantum measurements. The constant-width sampling principle draws on prior work; the [related-work account](references/RELATED_WORK.md) distinguishes the copy-complexity theorem, the direct implementation, and the measurement-class result from earlier stabilizer-learning algorithms.
 
+## Companion result: fresh primitive-label extraction
+
+The [Stabilizer Generator Copy Threshold](https://github.com/GoGoKo699/Stabilizer-Generator-Copy-Threshold) studies a different task: one fresh packet of identical copies of a pure stabilizer state with a free maximal isotropic module, returning one primitive label or failure with no wrong outputs. At dimension eight, four-copy measurements have positive conclusive probability on one and two qudits, yet every unambiguous joint POVM on four copies has zero conclusive probability at five or more qudits. A separate direct five-copy sampler gives primitive-label success probability $`1-2^{-n}`$ for every local dimension $`2^e`$, $`e\ge3`$.
+
+The [model comparison](science/primitive_extraction.md) explains the exact fresh-packet threshold of five for dimension eight and at least five sites, the small-system witnesses, and why these results do not establish unrestricted coherent-width optimality for subgroup learning. The table above remains the arithmetic classification of the specified tensor-character architecture.
+
 ## Read the science
 
 Start with the [scientific route](science/README.md) and [model and exact claims](science/model.md). The measurement cancels the Weyl multiplication phase, producing a classical outcome distribution; a baseline subtraction yields samples in the annihilator of $`L`$. Prime-primary quotient ranks then control how many samples are needed, while hard families of genuine qudit states establish the matching lower bounds.
@@ -41,6 +47,7 @@ Start with the [scientific route](science/README.md) and [model and exact claims
 | Anti-concentration, quotient generation and confidence | [Copy upper bound](science/copy_upper.md) |
 | Physical hard instances and limits on arbitrary measurements | [Copy lower bound](science/copy_lower.md) |
 | Exact arithmetic classification in the specified measurement class | [Coherent width](science/width.md) |
+| Fresh primitive-label threshold versus subgroup-learning width | [Companion comparison](science/primitive_extraction.md) |
 | Established ingredients and nearby results | [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib) |
 
 ## Learn the project
@@ -56,9 +63,10 @@ From the repository root, using Python 3.11 or later:
 ```sh
 python -m pip install -r verification/requirements.txt
 python verification/check_science.py
+python verification/check_fresh_sampler.py
 ```
 
-The deterministic diagnostics examine coefficient minima, the shear measurement, finite subgroup generation, strict-gap hard instances, and information and discrimination bounds. See [verification](verification/README.md) for the exact scope and dependencies. The checks support the finite ingredients; the analytic arguments establish the asymptotic theorem.
+The deterministic diagnostics examine coefficient minima, the shear measurement, finite subgroup generation, strict-gap hard instances, information and discrimination bounds, and the companion direct sampler on selected free stabilizers. See [verification](verification/README.md) for the exact scope and dependencies. The checks support the finite ingredients; the analytic arguments establish the asymptotic theorem.
 
 ## Scope
 

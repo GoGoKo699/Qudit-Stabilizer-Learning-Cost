@@ -98,4 +98,6 @@ H=L^{\mathrm{ann}}.
 
 Its conditional moment on $`G`$ is $`\omega^{-x\cdot y_0}F(x)`$. It equals one on $`L`$ and has magnitude strictly below $`1-\varepsilon`$ elsewhere. All subsequent differences are independent conditional on this baseline.
 
+For the more restrictive free pure-stabilizer promise, a [companion fresh five-copy construction](primitive_extraction.md#five-copies-can-also-sample-a-primitive-label-directly) chooses coefficients whose integer sum is zero and whose square sum vanishes modulo twice the dimension, canceling the eigenphases as well. That construction is not a substitute for this general baseline argument.
+
 Two blocks never need to coexist coherently. After measuring the initial block, only its classical label is kept. It is important to condition on the baseline rather than claiming that differences are unconditionally independent. The [generation proof](copy_upper.md) uses this conditional distribution and is uniform in the baseline.
