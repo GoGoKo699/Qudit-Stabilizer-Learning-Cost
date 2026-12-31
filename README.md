@@ -10,6 +10,10 @@ L=\{(v,w):|\langle\psi|P_{v,w}|\psi\rangle|=1\}.
 
 The promise separates all other labels from exact symmetries by an amplitude gap: $`|\langle\psi|P_{v,w}|\psi\rangle|\lt 1-\varepsilon`$ for every $`(v,w)\notin L`$. The state need not be a stabilizer state.
 
+## [Learning prime symmetries with shared erasures](science/shared-erasures.md)
+
+For fixed detection yield 0 < p < 1, the shot cost has order p^(−n) ln(ℓ/δ)/ε. All prime factors share the very same site mask. The [joint analysis](science/shared-erasures.md) connects this model with [Erased-Bell-Sampling](https://github.com/GoGoKo699/Erased-Bell-Sampling).
+
 ## Principal results
 
 Let the number of distinct prime factors of $`d`$ be $`\ell`$. For $`d\ge2`$, $`n\ge1`$, $`0\lt\varepsilon\le1/16`$, and failure probability $`0\lt\delta\le1/4`$, the minimax number of supplied state copies for exact recovery of $`L`$ obeys
